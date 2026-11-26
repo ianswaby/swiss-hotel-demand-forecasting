@@ -25,7 +25,7 @@ Source: Swiss Federal Statistical Office (FSO), open data.
 - Change regression median WAPE: 9.31%, better than the baseline in 126 of 179 communes
 - Gains are uneven: strong in seasonal communes like Saas-Grund, weak where hotel capacity changed (Sierre, Horgen)
 
-![Overnight stays and rooms available](images/capacity_vs_demand.png)
+![Overnight stays and rooms available](capacity_vs_demand%20%282%29.png)
 
 ## Still to come
 XGBoost, final test results, and a business recommendation.
