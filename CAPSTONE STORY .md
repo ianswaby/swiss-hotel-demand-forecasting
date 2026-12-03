@@ -1,7 +1,7 @@
 # Forecasting Swiss Hotel Demand: When Does a Model Beat "Same as Last Year"?
 
 *Capstone project, MSBA, Franklin University.*
-*Code: [swiss_hotel_models_final.ipynb](swiss_hotel_models_final.ipynb), [swiss_hotel_forecasting.ipynb](swiss_hotel_forecasting.ipynb), and [build_visitor_features.py](build_visitor_features.py)*
+*Code: [swiss_hotel_models_final.ipynb](swiss_hotel_models_final.ipynb), [swiss_hotel_forecasting.ipynb](swiss_hotel_forecasting.ipynb)*
 
 ## The Problem
 
