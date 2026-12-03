@@ -2,7 +2,7 @@
 
 Capstone project for my MSBA at Franklin University.
 
-**Full write-up: [Capstone Story](CAPSTONE_STORY.md)**
+**Full write-up: [Capstone Story](CAPSTONE STORY.md)**
 
 ## Question
 Do more advanced models actually improve on a "same month last year" forecast of hotel demand, and in which markets?
