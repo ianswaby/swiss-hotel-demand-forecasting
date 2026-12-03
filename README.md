@@ -50,7 +50,7 @@ One test year, models trained once and not refit, and September 2026 is the newe
 - `CAPSTONE_STORY.md`: full write-up
 - `swiss_hotel_models_final.ipynb`: models, charts, and final test results
 - `swiss_hotel_forecasting.ipynb`: data exploration and baseline
-- `build_visitor_features.py` and `visitors_features.csv`: visitor mix features built from the FSO table
+- `build_visitor_features.py` and `visitors features.csv`: visitor mix features built from the FSO table
 
 ## Tools
 Python, pandas, scikit-learn, XGBoost, matplotlib, Google Colab
